@@ -1,9 +1,50 @@
-# Jwadawatches
+# JwadaWatches WordPress Website
 
-This is the Jwadawatches repository.
+This repository now contains a full WordPress starter website that runs with Docker.
 
-## Current Date and Time
+## What's Included
 
-2026-02-22 15:50:49 UTC
+- `docker-compose.yml` with:
+  - `wordpress` container
+  - `mysql` container
+- `.env.example` for local configuration
+- A custom WordPress theme at:
+  - `wordpress/wp-content/themes/jwadawatches`
 
-Feel free to contribute!
+## Quick Start
+
+1. Copy environment values:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+2. Start WordPress + MySQL:
+
+   ```bash
+   docker compose up -d
+   ```
+
+3. Open the site setup wizard:
+
+   - <http://localhost:8080>
+
+4. Complete WordPress installation in your browser.
+
+5. In WordPress Admin, activate the **JwadaWatches** theme:
+
+   - `Appearance` -> `Themes` -> `JwadaWatches` -> `Activate`
+
+## Useful Commands
+
+Stop services:
+
+```bash
+docker compose down
+```
+
+View logs:
+
+```bash
+docker compose logs -f
+```
