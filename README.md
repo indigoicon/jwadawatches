@@ -1,9 +1,46 @@
-# Jwadawatches
+# Jwadawatches WordPress Website
 
-This is the Jwadawatches repository.
+This repository now includes a complete local WordPress setup using Docker Compose.
 
-## Current Date and Time
+## What is included
 
-2026-02-22 15:50:49 UTC
+- WordPress (`wordpress:latest`)
+- MariaDB (`mariadb:11`)
+- Persistent Docker volumes for app and database data
 
-Feel free to contribute!
+## Quick start
+
+1. Copy environment variables:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+2. (Optional) Edit `.env` to set your own passwords and port.
+
+3. Start the site:
+
+   ```bash
+   docker compose up -d
+   ```
+
+4. Open WordPress in your browser:
+
+   - `http://localhost:8080`
+   - Or your custom port from `.env`
+
+5. Complete the WordPress installer in the browser.
+
+## Useful commands
+
+Stop containers:
+
+```bash
+docker compose down
+```
+
+Stop and remove volumes (deletes WordPress and DB data):
+
+```bash
+docker compose down -v
+```
