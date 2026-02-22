@@ -1,0 +1,118 @@
+/*
+Theme Name: JwadaWatches
+Theme URI: https://example.com/jwadawatches
+Author: JwadaWatches Team
+Author URI: https://example.com
+Description: A lightweight starter theme for the JwadaWatches website.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 8.0
+Text Domain: jwadawatches
+*/
+
+:root {
+  --color-bg: #f8f5f0;
+  --color-surface: #ffffff;
+  --color-text: #1f1f1f;
+  --color-accent: #8d6a44;
+  --color-accent-dark: #6e4f31;
+  --container: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-accent-dark);
+}
+
+.site-header,
+.site-main,
+.site-footer {
+  width: min(100%, var(--container));
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.site-title a {
+  color: inherit;
+}
+
+.hero {
+  background: linear-gradient(140deg, #1f1f1f, #3f2e1f);
+  color: #fff;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  margin: 1.5rem 0;
+}
+
+.hero h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.hero p {
+  max-width: 60ch;
+  margin-bottom: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--color-accent);
+  color: #fff;
+  padding: 0.75rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.button:hover {
+  background: var(--color-accent-dark);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(31, 31, 31, 0.08);
+}
+
+.site-footer {
+  text-align: center;
+  color: #4b4b4b;
+  padding-bottom: 2rem;
+}
